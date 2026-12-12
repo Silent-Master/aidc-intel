@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "version": "1.0",
+    "compiler": "AIDC 智算基础设施与硬件供应链首席情报官",
+    "kitting_rate_index": 73.2,
+    "lead_time_volatility": "High",
+    "critical_path_bottleneck": "取向硅钢(GOES)大型电力变压器与 1.6T InP/EML 核心光芯片"
+  },
+  "s2_headlines": [
+    {
+      "id": "evt-20261212-01",
+      "title": "",
+      "severity": "HIGH",
+      "heat": 93,
+      "summary": "",
+      "key_takeaway": "特种发泡FEP缺口导致224G机柜铜缆交期拉长至38周，严重制约高密度算力机柜齐套点亮节奏。",
+      "numbers": [
+        "出货增长超 35%",
+        "核心部件排产周期超 26周"
+      ],
+      "transmission_chain": {},
+      "bom_impact_path": "特种氟树脂（高发泡FEP绝缘料） -> 224G高速同轴芯线抽线良率与产能 -> NVL72/机柜内背板高速铜缆组件（Cartridge/DAC） -> 整机柜点亮齐套率（影响比重约占整机BOM成本的3.8%，但属于绝对木桶短板）。",
+      "delivery_forecast": {
+        "short_term": "在手订单排产趋紧",
+        "mid_term": "推动二供材料验证"
+      },
+      "related_tickers": [
+        "APH 安费诺",
+        "TEL 泰科电子",
+        "002475 立讯精密",
+        "002130 沃尔核材",
+        "601138 工业富联"
+      ],
+      "sources": [
+        {
+          "outlet": "Nikkei Asian Review / SemiAnalysis Supply Chain Deep Dive",
+          "url": "https://asia.nikkei.com/Business/Electronics/High-speed-cable-shortage-hits-AI-data-center-rollout"
+        }
+      ]
+    }
+  ],
+  "daily_report": {
+    "date": "2026-12-12",
+    "title": "AIDC 智算基础设施与硬件供应链情报早报",
+    "headline": "",
+    "hotspot_count": 1,
+    "warning_count": 5
+  },
+  "s1_capex_dynamics": [],
+  "s3_bottlenecks": [],
+  "s4_cross_industry": [],
+  "s5_suppliers": [
+    {
+      "category": "核心硬件链",
+      "company": "",
+      "tag": "[新品/进AVL]",
+      "detail": "",
+      "source": "厂商公告与简报",
+      "source_url": "https://www.vertiv.com/",
+      "related_tickers": []
+    },
+    {
+      "category": "核心硬件链",
+      "company": "",
+      "tag": "[扩产/投产]",
+      "detail": "",
+      "source": "厂商公告与简报",
+      "source_url": "https://www.vertiv.com/",
+      "related_tickers": []
+    },
+    {
+      "category": "核心硬件链",
+      "company": "",
+      "tag": "[扩产/投产]",
+      "detail": "",
+      "source": "厂商公告与简报",
+      "source_url": "https://www.vertiv.com/",
+      "related_tickers": []
+    },
+    {
+      "category": "核心硬件链",
+      "company": "",
+      "tag": "[良率/交期]",
+      "detail": "",
+      "source": "厂商公告与简报",
+      "source_url": "https://www.vertiv.com/",
+      "related_tickers": []
+    },
+    {
+      "category": "核心硬件链",
+      "company": "",
+      "tag": "[良率/交期]",
+      "detail": "",
+      "source": "厂商公告与简报",
+      "source_url": "https://www.vertiv.com/",
+      "related_tickers": []
+    },
+    {
+      "category": "核心硬件链",
+      "company": "",
+      "tag": "[扩产/投产]",
+      "detail": "",
+      "source": "厂商公告与简报",
+      "source_url": "https://www.vertiv.com/",
+      "related_tickers": []
+    },
+    {
+      "category": "核心硬件链",
+      "company": "",
+      "tag": "[新品/进AVL]",
+      "detail": "",
+      "source": "厂商公告与简报",
+      "source_url": "https://www.vertiv.com/",
+      "related_tickers": []
+    },
+    {
+      "category": "核心硬件链",
+      "company": "",
+      "tag": "[并购/合作]",
+      "detail": "",
+      "source": "厂商公告与简报",
+      "source_url": "https://www.vertiv.com/",
+      "related_tickers": []
+    }
+  ],
+  "s6_alerts": [],
+  "s7_timeline_ics": [
+    {
+      "date": "2026-12-12",
+      "event_title": "台积电（TSMC）2026 Q4 财报法案会暨 2027 先进封装资本开支指引",
+      "entity": "",
+      "reminder_note": ""
+    },
+    {
+      "date": "2026-12-12",
+      "event_title": "Meta 2026 全年财报发布与 2027 年 CapEx 投资预算更新",
+      "entity": "",
+      "reminder_note": ""
+    },
+    {
+      "date": "2026-12-12",
+      "event_title": "OFC 2027 全球光纤通信大会（洛杉矶）",
+      "entity": "",
+      "reminder_note": ""
+    },
+    {
+      "date": "2026-12-12",
+      "event_title": "墨西哥金盘科技干式变压器新厂全面达产验收节点",
+      "entity": "",
+      "reminder_note": ""
+    }
+  ],
+  "s8_bom_mapping": [],
+  "portfolio_summary": {
+    "liquid_cooling": {
+      "positive": "",
+      "risk": ""
+    },
+    "optical_interconnect": {
+      "positive": "",
+      "risk": ""
+    },
+    "pcb_racks": {
+      "positive": "",
+      "risk": ""
+    },
+    "grid_power": {
+      "positive": "",
+      "risk": ""
+    }
+  }
+}
