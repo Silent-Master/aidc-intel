@@ -1,0 +1,278 @@
+{
+  "meta": {
+    "date": "2026-12-14",
+    "schema_version": "v1.0",
+    "source_briefing": "briefs/2026-12-14-aidc-hardware-morning-briefing.md"
+  },
+  "s2_headlines": [
+    {
+      "id": "evt-20261214-01",
+      "title": "200G EML 芯片衬底供货卡壳，1.6T 光模块全产业链交付周期被动拉长",
+      "severity": "HIGH",
+      "heat": 93,
+      "summary": "",
+      "key_takeaway": "InP 衬底缺陷致 200G EML 减产 25%，1.6T 模块交期拉长 4-6 周，硅光替代窗口提前。",
+      "numbers": [
+        "出货增长超 35%",
+        "核心部件排产周期超 26周"
+      ],
+      "transmission_chain": {
+        "source_driver": "上游 InP 高纯单晶棒生长缺陷率跳升导致 6 英寸衬底出片短缺",
+        "midstream_impact": "中游 200G EML 激光器芯片有效产出降低 25%，光组件贴装产线出现缺料等机",
+        "terminal_mapping": "终端 1.6T 光模块交付排产延宕 4~6 周，倒逼算力集群硅光外置光源替代方案加速"
+      },
+      "bom_impact_path": [
+        "算力托盘与交换背板",
+        "Low-Dk/Low-Df 石英布",
+        "极低损耗 CCL 覆铜板"
+      ],
+      "delivery_forecast": {
+        "short_term": "在手订单排产趋紧",
+        "mid_term": "推动二供材料验证"
+      },
+      "related_tickers": [
+        "300308 中际旭创",
+        "300502 新易盛",
+        "300394 天孚通信",
+        "COHR 高意",
+        "LITE 朗盛"
+      ],
+      "sources": [
+        {
+          "outlet": "官方公告",
+          "url": "https://www.lightcounting.com/report/optical-components-dec-2026"
+        }
+      ]
+    }
+  ],
+  "daily_report": {
+    "date": "2026-12-14",
+    "title": "AIDC 智算基础设施与硬件供应链情报早报",
+    "headline": "200G EML 芯片衬底供货卡壳，1.6T 光模块全产业链交付周期被动拉长",
+    "hotspot_count": 1,
+    "warning_count": 5
+  },
+  "s1_capex_dynamics": [
+    {
+      "date": "2026-12-14",
+      "title": "PJM 互连排队处理提速，美东 2.4GW 绿电核准并网配额锁定",
+      "fact": "",
+      "impact": "迫使超大规模云厂商将 115kV/230kV GIS 高压组合电器与升压主变采购节点较土建开工节点提前 9 个月，重型输变电设备备货半径被迫拉长至 18 个月以上。",
+      "source": "官方公告与监管审批",
+      "source_url": "https://www.pjm.com/planning/project-pipeline",
+      "related_tickers": []
+    },
+    {
+      "date": "2026-12-14",
+      "title": "爱尔兰更新数据中心能效指令，要求具备 100% 动态负荷响应能力",
+      "fact": "",
+      "impact": "加速大容量磷酸铁锂（LFP）储能集装箱及超级电容调频柜在欧系 AIDC 架构中的标配化，带动户内高压直挂储能变流器（PCS）寻源需求激增。",
+      "source": "官方公告与监管审批",
+      "source_url": "https://www.cru.ie/publications/data-centre-connection-policy",
+      "related_tickers": []
+    }
+  ],
+  "s3_bottlenecks": [],
+  "s4_cross_industry": [
+    {
+      "external_industry": "电网设备与新能源乘用车",
+      "impact_channel": "大宗原料与特种装备争夺",
+      "concrete_fact": "LME 现货铜价高位震荡，叠加新能源汽车高压快充线束与欧美电网老旧换新需求井喷，全球无氧铜杆（OFC，含氧量低于 5ppm）加工费环比暴涨 28%。AIDC 液冷冷板流道用高纯无氧铜及大截面铜母排（Busbar）面临来自通用电气（GE Vernova）与特斯拉供应商的竞价抢料。",
+      "risk_analysis": "AI 机柜级供电母线槽及液冷板纯加工成本在整机 BOM 中上升 1.8 个百分点；若未签订铜价套保协议，机柜集成商Q1毛利率将受损 70~110 个基点。",
+      "source_url": "https://www.lme.com/en/metals/non-ferrous/copper"
+    },
+    {
+      "external_industry": "跨国贸易物流与关税壁垒",
+      "impact_channel": "墨西哥制造原产地审查与物流转运",
+      "concrete_fact": "美国海关与边境保护局（CBP）加大对自墨入境算力机柜 BOM 穿透审计力度，针对原产于东亚的电源转换模块、不锈钢快接头执行严格的 321 节转口合规审查，货柜查验滞留天数由 4 天延长至 13 天【海关物流实测口径】。",
+      "risk_analysis": "北美墨莱塔尼亚及瓜达拉哈拉保税工厂出货节奏受阻，导致美西机房整体 Cluster 点亮测试节点被动推迟至少半个月。",
+      "source_url": "https://www.cbp.gov/trade/rulings/country-of-origin"
+    }
+  ],
+  "s5_suppliers": [
+    {
+      "category": "核心硬件链",
+      "company": "",
+      "tag": "[扩产/投产]",
+      "detail": "",
+      "source": "厂商公告与简报",
+      "source_url": "https://investors.vertiv.com/news-releases/default.aspx",
+      "related_tickers": []
+    },
+    {
+      "category": "核心硬件链",
+      "company": "",
+      "tag": "[新品/进AVL]",
+      "detail": "",
+      "source": "厂商公告与简报",
+      "source_url": "https://investors.credosemi.com/press-releases",
+      "related_tickers": []
+    },
+    {
+      "category": "核心硬件链",
+      "company": "",
+      "tag": "[良率/交期]",
+      "detail": "",
+      "source": "厂商公告与简报",
+      "source_url": "https://www.fii-foxconn.com/news",
+      "related_tickers": []
+    },
+    {
+      "category": "核心硬件链",
+      "company": "",
+      "tag": "[扩产/投产]",
+      "detail": "",
+      "source": "厂商公告与简报",
+      "source_url": "https://www.envicool.com/news",
+      "related_tickers": []
+    }
+  ],
+  "s6_alerts": [],
+  "s7_timeline_ics": [
+    {
+      "date": "2026-12-14",
+      "event_title": "台积电 2026Q4 财报电话会与先进封装指引",
+      "entity": "",
+      "reminder_note": ""
+    },
+    {
+      "date": "2026-12-14",
+      "event_title": "OFC 2027 光通信展览会与产业论坛开幕",
+      "entity": "",
+      "reminder_note": ""
+    },
+    {
+      "date": "2026-12-14",
+      "event_title": "欧盟新能效指令强制执行碳足迹申报节点",
+      "entity": "",
+      "reminder_note": ""
+    }
+  ],
+  "s8_bom_mapping": [
+    {
+      "subsystem": "供电与能源",
+      "bom_node": "电力变压器与开关柜",
+      "material": "电力变压器与开关柜",
+      "supply_status": "极度紧缺",
+      "trend": "↑拉长",
+      "typical_lead_time": "24~30周",
+      "daily_note": "",
+      "source_url": "https://www.prismark.com/",
+      "related_tickers": []
+    },
+    {
+      "subsystem": "供电与能源",
+      "bom_node": "柴油发电机组",
+      "material": "柴油发电机组",
+      "supply_status": "极度紧缺",
+      "trend": "→持平",
+      "typical_lead_time": "24~30周",
+      "daily_note": "",
+      "source_url": "https://www.prismark.com/",
+      "related_tickers": []
+    },
+    {
+      "subsystem": "供电与能源",
+      "bom_node": "服务器电源(PSU)/HVDC",
+      "material": "服务器电源(PSU)/HVDC",
+      "supply_status": "紧平衡",
+      "trend": "→持平",
+      "typical_lead_time": "24~30周",
+      "daily_note": "",
+      "source_url": "https://www.prismark.com/",
+      "related_tickers": []
+    },
+    {
+      "subsystem": "供电与能源",
+      "bom_node": "BBU与超级电容",
+      "material": "BBU与超级电容",
+      "supply_status": "紧平衡",
+      "trend": "↑拉长",
+      "typical_lead_time": "24~30周",
+      "daily_note": "",
+      "source_url": "https://www.prismark.com/",
+      "related_tickers": []
+    },
+    {
+      "subsystem": "高速互连",
+      "bom_node": "800G/1.6T光模块与光芯片",
+      "material": "800G/1.6T光模块与光芯片",
+      "supply_status": "极度紧缺",
+      "trend": "↑拉长",
+      "typical_lead_time": "24~30周",
+      "daily_note": "",
+      "source_url": "https://www.prismark.com/",
+      "related_tickers": []
+    },
+    {
+      "subsystem": "高速互连",
+      "bom_node": "AEC/DAC高速铜缆",
+      "material": "AEC/DAC高速铜缆",
+      "supply_status": "紧平衡",
+      "trend": "↑拉长",
+      "typical_lead_time": "24~30周",
+      "daily_note": "",
+      "source_url": "https://www.prismark.com/",
+      "related_tickers": []
+    },
+    {
+      "subsystem": "算力机柜与板材",
+      "bom_node": "AI服务器ODM整机柜",
+      "material": "AI服务器ODM整机柜",
+      "supply_status": "紧平衡",
+      "trend": "→持平",
+      "typical_lead_time": "24~30周",
+      "daily_note": "",
+      "source_url": "https://www.prismark.com/",
+      "related_tickers": []
+    },
+    {
+      "subsystem": "算力机柜与板材",
+      "bom_node": "高阶PCB/CCL与Low-Dk玻纤布",
+      "material": "高阶PCB/CCL与Low-Dk玻纤布",
+      "supply_status": "极度紧缺",
+      "trend": "↑拉长",
+      "typical_lead_time": "24~30周",
+      "daily_note": "",
+      "source_url": "https://www.prismark.com/",
+      "related_tickers": []
+    },
+    {
+      "subsystem": "液冷与热管理",
+      "bom_node": "液冷CDU/冷板/UQD快接头",
+      "material": "液冷CDU/冷板/UQD快接头",
+      "supply_status": "紧平衡",
+      "trend": "↑拉长",
+      "typical_lead_time": "24~30周",
+      "daily_note": "",
+      "source_url": "https://www.prismark.com/",
+      "related_tickers": []
+    }
+  ],
+  "portfolio_summary": [
+    {
+      "sector": "液冷与热管理",
+      "catalysts": "北美 CSP 加速推动 100kW+ 单机柜规模部署，全浸没及高扬程 CDU（制冷分配单元）集采需求提前释放；不锈钢 UQD04 快接头规范落地推动标准化二供渗透。",
+      "supply_risks": "精密板式换热器（PHE）激光焊接工序产能受限，医用与高洁净级 EPDM O型密封圈受特种橡胶原料配额影响，排产交期外溢至 22 周。",
+      "sourcing_strategy": "优先启动丹佛斯、阿法拉伐高扬程板换的年度框架协议（LTA）锁定；启动国内头部精密冲压厂快接头公母头配合公差的二供全套跑合测试。"
+    },
+    {
+      "sector": "高速光互连与铜连接",
+      "catalysts": "超大规模集群对 1.6T-DR8/2xFR4 模块下订量超预期，单节点光电互连密度同比提升 80%；DSP 算力背板与盒式交换机连接加速消耗高密度 DAC 产能。",
+      "supply_risks": "200G EML 激光器芯片良率爬坡遇冷，前端 InP（磷化铟）3英寸转6英寸衬底晶格位错率偏高，实际交付齐套率下滑至 74%。",
+      "sourcing_strategy": "锁定天孚通信、Fabrinet 代工保供通道，对 200G EML 现货与晶圆配额执行双周滚动预警；扩充 Credo/Marvell 芯片支持的 AEC 备选料号。"
+    },
+    {
+      "sector": "算力机柜、ODM 与高多层 PCB",
+      "catalysts": "新一代多机柜集成集群（Multi-Rack Cluster）进入整机量产周期，中国台湾主力 ODM 厂前三季度外协贴片产线利用率维持在 92% 高位。",
+      "supply_risks": "56-64 层高多层板（HLC）钻孔良率受限于超细微孔偏摆，日东纺（Nittobo）超低介损 Low-Dk/Low-Df 石英玻纤布交期拉长至 34 周以上。",
+      "sourcing_strategy": "推动胜宏科技、沪电股份在辅助网络板卡上加大台光电 (EM-892K) 等替代 CCL 认证，预先买断石英布基础胚布期货仓单。"
+    },
+    {
+      "sector": "电网、重电与出海配电",
+      "catalysts": "欧美独立系统运营商（PJM/ERCOT）并网审查加速放行批复，230kV/500kV 升压变压器与箱式变电站出海新签长协价格环比上涨 6-8%。",
+      "supply_risks": "高牌号取向硅钢（GOES）受全球电工钢轧机维护停工影响供应趋紧；大功率柴油发电机组重型燃油喷射总成交付周期达 58 周。",
+      "sourcing_strategy": "针对已核准拿地的基建项目执行变压器“带单锁料”，与金盘科技、伊戈尔签署固定违约赔偿条款的长单，防范上游钢厂产能转单风险。"
+    }
+  ]
+}
