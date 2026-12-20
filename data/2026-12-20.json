@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "date": "2026-12-20",
+    "schema_version": "v1.0",
+    "source_briefing": "briefs/2026-12-20-aidc-hardware-morning-briefing.md"
+  },
+  "s2_headlines": [],
+  "daily_report": {
+    "date": "2026-12-20",
+    "title": "AIDC 智算基础设施与硬件供应链情报早报",
+    "headline": "AIDC 智算基础设施供应链动态",
+    "hotspot_count": 0,
+    "warning_count": 5
+  },
+  "s1_capex_dynamics": [],
+  "s3_bottlenecks": [],
+  "s4_cross_industry": [],
+  "s5_suppliers": [],
+  "s6_alerts": [],
+  "s7_timeline_ics": [],
+  "s8_bom_mapping": [],
+  "portfolio_summary": {
+    "liquid_cooling": {
+      "tailwinds": "随着Rubin平台进入前置量产筹备，单机柜解热需求跃升至140kW以上，液冷全覆盖率显著提升。CDU泵体冗余配置与板式换热器（PHE）规格升级直接带动BOM单机价值量提升18%-22%。",
+      "bottlenecks": "盲插快换接头（UQD）公母头公差配合及耐腐蚀O型密封圈仍面临产能爬坡缓慢问题，头部供应商交付周期维持在28-34周高位。"
+    },
+    "optical_and_copper_interconnect": {
+      "tailwinds": "Hyperscaler对1.6T单模光模块（200G/通道）需求提前锁定，硅光PIC（光电共封与相干下沉）良率从二季度的65%稳步提升至78%【厂商口径】，带动高速互连渗透率激增。",
+      "bottlenecks": "发泡PFA/FEP树脂绝缘层高速铜缆拉线设备交付排期超过14个月，224G PAM4铜缆发泡芯线良率受制于外径一致性控制，二线线缆厂报废率仍超35%。"
+    },
+    "compute_rack_and_pcb": {
+      "tailwinds": "NVL72整机柜架构中母线排（Busbar）与高阶HDI中板出货量环比激增，M8级极低损耗覆铜板（CCL）已实现超大规模部署。",
+      "bottlenecks": "极低介电常数（Low-Dk）及极低损耗（Low-Df）石英玻纤布（E-glass/Q-glass）受日系原厂窑炉扩建周期限制，供应短缺至少将持续至2027年Q2。"
+    },
+    "power_grid_and_transformers": {
+      "tailwinds": "北美及西欧大容量高压变电站配电订单外溢，230kV/500kV级升压变压器与中压气体绝缘开关柜（GIS）出海订单量价齐升，长协锁定保障期拉长至36个月。",
+      "bottlenecks": "高磁感取向硅钢（Hi-B GOES）全球有效产能几乎被头部变压器原厂长协包揽，未锁单的中小数据中心EPC面临120周以上的交货等待期。"
+    }
+  }
+}
